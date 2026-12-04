@@ -19,7 +19,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/brandonhimpfen/airports",
+      "identifier": "https://github.com/brandondatasets/airports",
       "relation": "isSupplementTo",
       "scheme": "url"
     }
