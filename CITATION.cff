@@ -5,8 +5,8 @@ type: dataset
 authors:
   - family-names: Himpfen
     given-names: Brandon
-repository-code: https://github.com/brandonhimpfen/airports
-url: https://github.com/brandonhimpfen/airports
+repository-code: https://github.com/brandondatasets/airports
+url: https://github.com/brandondatasets/airports
 license: MIT
 version: 1.0.0
 date-released: 2026-05-11
